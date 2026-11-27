@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- c:\Users\Asus\unitar\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Asus\unitar\hw5unitar
+plugins: anyio-4.16.0, platformdirs-4.14.5
+collecting ... collected 4 items
+
+tests/test_budget.py::test_calculate_totals_by_category_sorted PASSED    [ 25%]
+tests/test_budget.py::test_calculate_budget_summary_values PASSED        [ 50%]
+tests/test_budget.py::test_calculate_budget_summary_empty_raises PASSED  [ 75%]
+tests/test_budget.py::test_load_expenses_missing_file_raises PASSED      [100%]
+
+============================== 4 passed in 0.07s ==============================
